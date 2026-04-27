@@ -2,5 +2,5 @@ node_modules/
 dist/
 ticket-api-firebase-adminsdk.json
 .env
-serviceAccountKey.json
-firebaseServiceAccountKey.json
+config/serviceAccountKey.json
+config/firebaseServiceAccountKey.json
